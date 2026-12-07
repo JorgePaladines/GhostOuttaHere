@@ -1,0 +1,2 @@
+# GhostOuttaHere
+Ghost Outta Here is a mobile game where you try to get as far as possible while avoiding procedurally generated obstacle areas with support elements such as launch pads and vehicles that you possess to change how you control the character.  Hold the left and right area of the screen to steer in that direction. Hold or press the middle area of the screen to use the possessed objects.  If you like Endless Runners, you're going to like this one. Try to beat your high score!

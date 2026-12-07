@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6338159253908029105
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4170423346048166109}
+  - component: {fileID: 175475613315687337}
+  m_Layer: 6
+  m_Name: GridSpawner
+  m_TagString: SpawnCollider
+  m_Icon: {fileID: 5132851093641282708, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4170423346048166109
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6338159253908029105}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4.54811, y: -0.69, z: 1.20709}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &175475613315687337
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6338159253908029105}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e72f3bce0f4d464880ea10beb4effec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GridGenerator
+  _levelPrefabs:
+  - {fileID: 3801998558226639976, guid: aa0f88fb41b1eb24d93f38032b29b11c, type: 3}
+  - {fileID: 5681835396995405530, guid: 16cac2512258d4b469f66fe143364402, type: 3}
+  - {fileID: 6292264562339413740, guid: fcbe7140847e5344390d7c4fd35efe88, type: 3}
+  - {fileID: 2165853157730542931, guid: 84a99206cce484f4c849699ff584a739, type: 3}
+  - {fileID: 810960194398764015, guid: 1d2b400cbe1fc1f48b296d211702c820, type: 3}
+  - {fileID: 2165853157730542931, guid: a4808633c15ddfe4cb9d54f5baf9c0bf, type: 3}
+  - {fileID: 2165853157730542931, guid: 375c413d0f7674b41b2291f2ea3d755f, type: 3}
+  - {fileID: 810960194398764015, guid: d11b59b5e30911f4487d8c5d6d99fe2d, type: 3}
+  - {fileID: 2522017743769557762, guid: e62e2a9c9d1525249a2043ad615d4635, type: 3}
+  _gridSpawnerTrigger: {fileID: 6708424292020798689, guid: 2aaf6a721a9ac9144bcbd9630e99c6e3, type: 3}
+  _boundaryWall: {fileID: 90391290039175848, guid: 2dd935fadd8a3314498f67a7819661c2, type: 3}
+  _superBoostSpawnerPrefab: {fileID: 2308607769326722299, guid: 5522d74553a6a3e4aa2327422491f481, type: 3}
+  _numStartingSections: 20
+  _numPrefabsPerSection: 5
+  _sectionsDespawnBuffer: 5
+  _superBoostTriggerSpawnHeight: 120

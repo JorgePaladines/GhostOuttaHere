@@ -1,0 +1,1 @@
+public enum ScreenZone { Left, Middle, Right }
